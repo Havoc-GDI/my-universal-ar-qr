@@ -7,7 +7,7 @@
   <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
   <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
   <style>
-    html, body { margin: 0; padding: 0; overflow: hidden; height: 100%; background: #000; }
+    body { margin: 0; overflow: hidden; }
     .arjs-loader { display: none !important; }
   </style>
 </head>
@@ -16,10 +16,9 @@
     arjs="sourceType: webcam; debugUIEnabled: false;"
     renderer="logarithmicDepthBuffer: true;"
     vr-mode-ui="enabled: false"
-    embedded
   >
     <a-box
-      position="0 0 -1"
+      position="0 0.5 -1"
       rotation="0 45 0"
       color="hotpink"
       depth="0.3"
